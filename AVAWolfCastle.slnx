@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AVAWolfCastle/AVAWolfCastle.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AVAWolfCastle.Tests/AVAWolfCastle.Tests.csproj" />
+  </Folder>
+</Solution>
